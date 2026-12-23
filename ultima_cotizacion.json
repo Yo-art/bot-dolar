@@ -1,7 +1,7 @@
 {
   "actual": {
     "fiwind": {
-      "compra": 1649.3383752362947,
+      "compra": 1647.780926345609,
       "venta": 1673.0038013307985
     },
     "supervielle": {
@@ -9,5 +9,5 @@
       "venta": 1575.5
     }
   },
-  "diferencia": 92.84
+  "diferencia": 91.28
 }
